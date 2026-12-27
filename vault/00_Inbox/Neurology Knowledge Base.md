@@ -44,3 +44,25 @@ sources: []
 
 - Neuromuscular／GBS 教科書整理：[[BBE、MFS 與 GBS 亞型：教科書觀點整理]]
 - Neuromuscular／GBS 亞型（AIDP、AMAN、AMSAN）教科書大綱整理：[[GBS 亞型比較：AIDP、AMAN、AMSAN 與變異型（教科書大綱）]]
+
+
+## AI 補充（待審）2026-12-28
+
+status:: ai-draft
+
+> [!warning] 可能需要更正
+> 頁首 00–10 為舊版編號。依新版 AGENTS.md，已整理的主題筆記直接放入 02–12 對應資料夾。00_Inbox 保留系統文件、總索引、[[待審清單]] 與原始輸入。
+
+### 依資料夾瀏覽
+
+EEG 可從 [[癲癇與 EEG MOC]] 或 [[00 EEG Lectures MOC]] 進入。下表依目前路徑自動更新。
+
+```dataview
+TABLE WITHOUT ID key AS "資料夾", length(rows) AS "篇數", rows.file.link AS "筆記"
+FROM ""
+WHERE regexmatch("^(0[2-9]|1[0-2]) .*", file.folder)
+GROUP BY file.folder
+SORT key ASC
+```
+
+來源依據為 Vault 的 AGENTS.md 與本次確認的搬移清單。
