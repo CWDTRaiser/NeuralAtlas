@@ -74,3 +74,33 @@ Pending：需查證（關鍵字：GABA-A receptor、gephyrin、GlyT2、SPSD anti
 ## 相關筆記
 
 [[GAD65 神經自體免疫的發現史與研究進展]]
+
+## AI 補充（待審）2027-01-01
+
+status:: ai-draft
+
+> 目前針對sps或是gad65最前沿的討論都是針對什麼部分呢？
+
+### 難治性 SPS 能否在停止長期免疫治療後仍維持功能？
+
+KYSA-8 是 26 人的單臂第二期試驗。接受 CD19 CAR-T（mivocabtagene autoleucel）後，第 16 週走完 25 英尺的時間較基線縮短中位數 45.6%。24/26 出現第 1–2 級 cytokine release syndrome，3/26 出現第 1 級 ICANS。廠商另於會議公布一年時 20/26 步行時間仍較基線縮短至少 20%。這是步行終點，不能解讀為 77% 完全緩解。[期刊報告 PMID 43002394](https://pubmed.ncbi.nlm.nih.gov/43002394/) · [一年資料，廠商會議公告，非期刊論文](https://ir.kyvernatx.com/news-releases/news-release-details/kyverna-therapeutics-presents-full-one-year-registrational-data)
+
+Rituximab 的安慰劑對照試驗在六個月未顯示顯著組間差異。兩試驗設計及終點不同，不能據此判斷 CAR-T 優於 rituximab。值得追蹤 B 細胞重建後的復發率、日常功能、重新使用免疫治療的時間和延遲毒性。[PMID 28749549](https://pubmed.ncbi.nlm.nih.gov/28749549/)
+
+### GAD65 免疫反應由誰維持？
+
+8 位 GAD65 相關神經症候群患者與 8 位非發炎對照的單細胞研究發現，患者 CSF 中活化的 CD4⁺ stem cell-like memory T cells（TSCM）富集並有克隆擴增。重組的 40 個 CSF B 細胞受體中有 10 個辨識 GAD65。這支持鞘內免疫反應，但沒有證明擴增的 T 細胞也辨識 GAD65，或抗體單獨造成 SPS。[PMID 41880578](https://pubmed.ncbi.nlm.nih.gov/41880578/)
+
+### 哪些陽性結果與症狀有關？
+
+167 位血清及 CSF GAD65 均陽性的成人中，以 RIA 測得 CSF ≥1 nmol/L 辨識臨床相關 GAD65 神經疾病的敏感度為 89.7%、特異度 94%。這是特定樣本與平台的鑑別結果，不能直接換成 ELISA 數值、用於一般人篩檢，或當成 SPS 活動度指標。仍須結合臨床表型及 EMG。[PMID 42974934](https://pubmed.ncbi.nlm.nih.gov/42974934/) · [PMID 40323494](https://pubmed.ncbi.nlm.nih.gov/40323494/)
+
+### 為何同一抗體會出現不同表型及治療反應？
+
+GAD65 顳葉癲癇的人體手術組織支持早期細胞毒性 T 細胞介導的神經元損傷。2026 年彙整 375 個已發表病例的研究，在部分治療分組觀察到較早介入與較佳發作控制相關。研究問題是如何識別仍有活動性發炎的階段，以及何時轉為持續致癲癇的結構性病變。病例選擇和治療分組偏差限制因果推論，不能將癲癇的時間窗直接套用到 SPS。[DOI 10.1093/brain/awac404](https://doi.org/10.1093/brain/awac404) · [PMID 42347129](https://pubmed.ncbi.nlm.nih.gov/42347129/)
+
+### 新抗體能否解釋部分未分類病例？
+
+SNAP91（AP180）與 amphiphysin 都參與突觸小泡內吞。已有 SNAP91 抗體陽性合併 SPS 表型的個案報告。單例尚不足以確認因果、診斷特異性或腫瘤關聯。[PMID 43216006](https://pubmed.ncbi.nlm.nih.gov/43216006/)
+
+Pending：需查證（關鍵字：KYSA-8 controlled comparison and durability、GAD65 TSCM antigen specificity、CSF GAD65 external validation、SNAP91 SPS replication）。
